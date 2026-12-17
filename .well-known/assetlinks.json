@@ -1,0 +1,14 @@
+[
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "io.github.samer_adhkar.twa",
+      "sha256_cert_fingerprints": [
+        "A8:81:B6:2A:D7:06:5A:7C:4B:DD:8B:A2:F7:E0:18:93:CE:DD:24:15:76:44:47:BD:84:9A:0D:6B:FE:B8:C8:99"
+      ]
+    }
+  }
+]
