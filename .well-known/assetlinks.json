@@ -22,5 +22,17 @@
         "EC:19:56:9B:ED:0E:0A:52:AE:CA:F1:20:AB:C6:58:82:9A:19:3D:4B:B5:CB:49:7C:96:16:5B:0F:DE:13:2B:CF"
       ]
     }
+  },
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "io.github.samer_adhkar.mustalah",
+      "sha256_cert_fingerprints": [
+        "EC:19:56:9B:ED:0E:0A:52:AE:CA:F1:20:AB:C6:58:82:9A:19:3D:4B:B5:CB:49:7C:96:16:5B:0F:DE:13:2B:CF"
+      ]
+    }
   }
 ]
